@@ -1,0 +1,66 @@
+/** @type {import('tailwindcss').Config} */
+export default {
+  darkMode: "class",
+  content: ["./index.html", "./src/**/*.{js,ts,jsx,tsx}"],
+  theme: {
+    container: {
+      center: true,
+    },
+    extend: {
+      colors: {
+        primary: {
+          50: '#E8F4F6',
+          100: '#C5E3E8',
+          200: '#9ECFD6',
+          300: '#6FB8C1',
+          400: '#3D9FA9',
+          500: '#0F4C5C',
+          600: '#0D4150',
+          700: '#0A3543',
+          800: '#072937',
+          900: '#041D2A',
+        },
+        warning: {
+          50: '#FEF3EC',
+          100: '#FDE2CC',
+          200: '#FBC899',
+          300: '#F9AC66',
+          400: '#F08F33',
+          500: '#E36414',
+          600: '#C25311',
+          700: '#A1430E',
+          800: '#80330B',
+          900: '#602608',
+        },
+        success: {
+          50: '#E8FAF8',
+          100: '#C5F3EE',
+          200: '#9EE9E1',
+          300: '#6FDAD2',
+          400: '#3DCBBF',
+          500: '#2EC4B6',
+          600: '#26A397',
+          700: '#1E8379',
+          800: '#16625A',
+          900: '#0E423B',
+        },
+        danger: {
+          50: '#FEF2F2',
+          100: '#FEE2E2',
+          200: '#FECACA',
+          300: '#FCA5A5',
+          400: '#F87171',
+          500: '#EF4444',
+          600: '#DC2626',
+          700: '#B91C1C',
+          800: '#991B1B',
+          900: '#7F1D1D',
+        },
+      },
+      fontFamily: {
+        sans: ['"Noto Sans SC"', 'system-ui', '-apple-system', 'sans-serif'],
+      },
+    },
+  },
+  plugins: [],
+};
